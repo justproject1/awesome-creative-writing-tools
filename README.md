@@ -74,6 +74,7 @@ Where to publish and sell your creative work.
 - [Grammarly](https://www.grammarly.com/) - Grammar and style checker.
 - [ProWritingAid](https://prowritingaid.com/) - Writing analysis tool.
 - [Hemingway Editor](https://hemingwayapp.com/) - Readability checker.
+- [Text Tool Shed Readability Checker](https://texttoolshed.com/readability-checker/) - Check readability scores for a draft directly in the browser.
 - [LanguageTool](https://languagetool.org/) - Open-source grammar checker.
 
 ## World Building
